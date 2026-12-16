@@ -26,7 +26,7 @@ A aplicação permite cadastrar funcionários via terminal, exibir seus dados e 
 ## 🗂️ Estrutura do projeto
 
 ```
-Funcionarios/
+Funcion-rios/
 └── funcionarios/
     ├── Funcionarios.java            # Classe modelo (atributos, construtores e métodos)
     └── Principal_funcionarios.java  # Classe principal com o fluxo de interação
@@ -65,8 +65,8 @@ Funcionarios/
 
 ```bash
 # Clonar o repositório
-git clone https://github.com/kayke7899-cmd/Funcionarios.git
-cd Funcionarios
+git clone https://github.com/kayke7899-cmd/Funcion-rios.git
+cd Funcion-rios
 
 # Compilar
 javac funcionarios/*.java
@@ -112,6 +112,7 @@ Salário...: R$3300.0
 **Kayke Augusto Martins Araujo**
 
 - GitHub: [@kayke7899-cmd](https://github.com/kayke7899-cmd)
+- LinkedIn: [Kayke Augusto](https://www.linkedin.com/in/kayke-augusto-473264413)
 
 ---
 
